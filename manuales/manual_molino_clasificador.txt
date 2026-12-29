@@ -1,0 +1,7 @@
+Si el molino pierde caudal de producción, compruebe primero el desgaste de los elementos de molienda y la alimentación de material. Una alimentación irregular provoca variaciones de granulometría y sobrecarga del motor principal.
+
+El clasificador dinámico regula el tamaño de partícula mediante la velocidad del rotor selector. A mayor velocidad del rotor, producto más fino y menor caudal; a menor velocidad, producto más grueso y mayor caudal.
+
+Si el producto sale demasiado grueso, aumente gradualmente la velocidad del clasificador y verifique que no haya fugas de aire en las juntas. Las fugas permiten el paso de partículas gruesas sin clasificar.
+
+La limpieza del clasificador debe hacerse con la planta parada y bloqueada. Retire el material acumulado en las paletas del rotor, porque el desequilibrio provoca vibraciones y desgaste prematuro de los rodamientos.

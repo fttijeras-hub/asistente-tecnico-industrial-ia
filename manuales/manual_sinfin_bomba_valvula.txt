@@ -1,0 +1,7 @@
+Si el sinfín transportador se atasca, detenga el accionamiento y bloquee la instalación antes de abrir cualquier registro. Nunca introduzca las manos en el canal con el sinfín en marcha. Compruebe si hay material compactado o un objeto extraño entre la hélice y la artesa.
+
+El ruido metálico en un sinfín suele indicar contacto entre la hélice y la artesa por desgaste de los apoyos intermedios. Revise los casquillos de los colgaderos y la alineación del eje.
+
+Si la bomba de agua pierde presión, compruebe el nivel del depósito de aspiración, la limpieza del filtro y la ausencia de aire en la tubería. La cavitación produce ruido, vibración y daño en el rodete.
+
+Una válvula que no cierra del todo puede tener material depositado en el asiento. Cierre y abra la válvula varias veces con la línea despresurizada y, si persiste la fuga, desmonte e inspeccione el asiento y la junta.

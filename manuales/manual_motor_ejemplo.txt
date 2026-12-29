@@ -1,0 +1,7 @@
+Si el motor supera los 90 grados de temperatura en la carcasa, detenga la máquina y compruebe la ventilación. Un sobrecalentamiento sostenido degrada el aislamiento del bobinado y acorta la vida útil del motor.
+
+El mantenimiento preventivo del motor incluye limpiar las rejillas de ventilación cada tres meses, revisar el estado de los rodamientos cada seis meses y medir la resistencia de aislamiento una vez al año.
+
+Ante una vibración anormal, compruebe primero la alineación del eje y el apriete de los tornillos de la bancada. Si la vibración persiste, inspeccione los rodamientos en busca de desgaste o falta de lubricación.
+
+El variador de frecuencia debe configurarse con la corriente nominal indicada en la placa del motor. Una corriente configurada por encima de la nominal elimina la protección térmica y puede quemar el bobinado.
